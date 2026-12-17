@@ -1,5 +1,19 @@
-# 💫 About Me:
-## Hi there! 👋 I'm Tanjimul Islam<br><br>I'm a Computer Science and Engineering student at United International University (UIU), passionate about **Artificial Intelligence, Machine Learning, and Software Development**. I enjoy learning new technologies and building practical projects that solve real-world problems.<br><br>### 🙋‍♂️ About Me<br><br>- 🔭 **I'm currently working on:** AI/ML projects, NLP research, and improving my software development skills.<br>- 👯 **I'm looking to collaborate on:** AI/ML, Natural Language Processing (NLP), and open-source projects.<br>- 🤝 **I'm looking for help with:** Deep Learning, Large Language Models (LLMs), and building real-world AI applications.<br>- 🌱 **I'm currently learning:** Python, Machine Learning, Data Science, Deep Learning, and Generative AI.<br>- 💬 **Ask me about:** Python, C++, React, JavaScript, SQL, Git, and my SpeakNext research project.<br>- ⚡ **Fun fact:** I enjoy exploring how AI can break language barriers and make technology more accessible.<br><br>### 🎯 My Goal<br><br>To become an **Applied AI Engineer** and build intelligent, impactful, and user-friendly AI-powered applications.
+💫 About Me:
+Hi there! 👋 I'm Tanjimul Islam
+
+I'm a Computer Science and Engineering student at United International University (UIU), passionate about **Artificial Intelligence, Machine Learning, and Software Development**. I enjoy learning new technologies and building practical projects that solve real-world problems.
+
+- 🔭 **I'm currently working on:** AI/ML projects, NLP research, and improving my software development skills.
+- 👯 **I'm looking to collaborate on:** AI/ML, Natural Language Processing (NLP), and open-source projects.
+- 🤝 **I'm looking for help with:** Deep Learning, Large Language Models (LLMs), and building real-world AI applications.
+- 🌱 **I'm currently learning:** Python, Machine Learning, Data Science, Deep Learning, and Generative AI.
+- 💬 **Ask me about:** Python, C++, React, JavaScript, SQL, Git, and my SpeakNext research project.
+- ⚡ **Fun fact:** I enjoy exploring how AI can break language barriers and make technology more accessible.
+
+🎯 My Goal
+
+To become an **Applied AI Engineer** and build intelligent, impactful, and user-friendly AI-powered applications.
+
 
 
 ## 🌐 Socials:
